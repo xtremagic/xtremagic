@@ -10,8 +10,6 @@ for magicians, mentalists and hobbyists.
 
 
 <p align="center">
-  <a href="https://xtremagic.com"><img src="https://img.icons8.com/color/96/domain.png" width="40" height="40" alt="Website"/></a>
-  &nbsp;&nbsp;
   <a href="https://www.instagram.com/xtremagic/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram"/></a>
   &nbsp;&nbsp;
   <a href="https://x.com/xtremagic"><img src="https://img.icons8.com/fluency/96/twitterx.png" width="40" height="40" alt="X"/></a>
