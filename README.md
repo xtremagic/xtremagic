@@ -10,6 +10,8 @@ for magicians, mentalists and hobbyists.
 
 
 <p align="center">
+  <a href="https://xtremagic.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="40" height="40" alt="Website"/></a>
+  &nbsp;&nbsp;
   <a href="https://www.instagram.com/xtremagic/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram"/></a>
   &nbsp;&nbsp;
   <a href="https://x.com/xtremagic"><img src="https://img.icons8.com/fluency/96/twitterx.png" width="40" height="40" alt="X"/></a>
@@ -42,12 +44,43 @@ intuitive experiences and unforgettable moments.
 
 ## Our Apps
 
-| Application | Description |
-| :--- | :--- |
-| **DeckArt** | Bringing playing cards to life through immersive 3D and augmented reality. |
-| **LetterRack** | Digital word magic and mentalism experiences. |
-| **MnemoStack** | Training and practice tools for memorized deck enthusiasts. |
-| **Skwyrl** | Exploring new possibilities in digital magic. |
+<table>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/email-prediction/id6759333225"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/70/54/827054b4-c034-0a48-8898-54b1b04cb021/icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="EmailPrediction icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/email-prediction/id6759333225"><strong>EmailPrediction</strong></a><br/>Silently email your prediction before the spectator even makes a choice.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/email-prediction/id6759333225"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download EmailPrediction on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/virtuadeck/id6754241398"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/52/c0/7352c0e8-53a4-cd6f-2fda-1df21d5e4481/icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="VirtuaDeck icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/virtuadeck/id6754241398"><strong>VirtuaDeck</strong></a><br/>A spectator names any card, and only that card turns over by itself.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/virtuadeck/id6754241398"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download VirtuaDeck on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/mnemostack/id6755091634"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/d0/56/55d0565a-45e1-c035-f761-ce69a0610cc1/icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="MnemoStack icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/mnemostack/id6755091634"><strong>MnemoStack</strong></a><br/>Know the card a spectator freely stops at, powered by memorized-deck principles.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/mnemostack/id6755091634"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download MnemoStack on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/letterrack/id6764377699"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/0f/7b/500f7b77-db5a-128f-2bb3-8bf9b003ed6c/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="LetterRack icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/letterrack/id6764377699"><strong>LetterRack</strong></a><br/>The mentalist's secret weapon: three word-reading effects in one elegant tool.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/letterrack/id6764377699"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download LetterRack on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/rsvprediction/id6775197329"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/9e/7e/479e7eb8-1045-f05f-6979-eb99f777fb49/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="RSVPrediction icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/rsvprediction/id6775197329"><strong>RSVPrediction</strong></a><br/>A silent performance companion: words flash one by one at your chosen speed.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/rsvprediction/id6775197329"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download RSVPrediction on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/wingcue-mind-reading/id6772584614"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/e7/0c/70e70cab-6895-de89-c28f-deb21b8eed1a/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="WingCue icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/wingcue-mind-reading/id6772584614"><strong>WingCue</strong></a><br/>Mind reading through drawing: reveal the image locked in a spectator's mind.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/wingcue-mind-reading/id6772584614"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download WingCue on the App Store"/></picture></a></td>
+  </tr>
+  <tr>
+    <td width="80" align="center"><a href="https://apps.apple.com/us/app/colurai87/id6753147068"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/28/50/0628502d-af02-7154-184a-f6124f43c944/icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" width="64" height="64" alt="ColurAI87 icon"/></a></td>
+    <td><a href="https://apps.apple.com/us/app/colurai87/id6753147068"><strong>ColurAI87</strong></a><br/>Modern mentalism for the whole room: six spectators, six random cards, one photo.</td>
+    <td width="140" align="center"><a href="https://apps.apple.com/us/app/colurai87/id6753147068"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" height="40" alt="Download ColurAI87 on the App Store"/></picture></a></td>
+  </tr>
+</table>
 
 ## Our Technology
 
