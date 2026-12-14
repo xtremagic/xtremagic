@@ -8,27 +8,19 @@ Independent software studio crafting digital magic experiences
 for magicians, mentalists and hobbyists.
 </p>
 
+
 <p align="center">
-  <a href="https://xtremagic.com">
-    <img src="https://img.icons8.com/color/96/domain.png" width="40" height="40" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/xtremagic/">
-    <img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="https://x.com/xtremagic">
-    <img src="https://img.icons8.com/fluency/96/twitterx.png" width="40" height="40" alt="X"/>
-  </a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@vincentlaunay.dev">
-    <img src="https://img.icons8.com/color/96/tiktok.png" width="40" height="40" alt="TikTok"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/company/111069506/">
-    <img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn"/>
-  </a>
+  <a href="https://xtremagic.com"><img src="https://img.icons8.com/color/96/domain.png" width="40" height="40" alt="Website"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/xtremagic/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" height="40" alt="Instagram"/></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/xtremagic"><img src="https://img.icons8.com/fluency/96/twitterx.png" width="40" height="40" alt="X"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/color/96/tiktok.png" width="40" height="40" alt="TikTok"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/111069506/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn"/></a>
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
