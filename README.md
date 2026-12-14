@@ -42,6 +42,8 @@ devices into powerful tools for magic and mentalism.
 Our philosophy is simple: sophisticated technology,
 intuitive experiences and unforgettable moments.
 
+Founded and developed by [Vincent Launay](https://github.com/vincentlaunay), independent developer and creative mind.
+
 ## Our Apps
 
 <table>
