@@ -9,20 +9,24 @@ for magicians, mentalists and hobbyists.
 </p>
 
 <p align="center">
-  <a href="https://xtremagic.com">
-    <img src="https://img.shields.io/badge/Website-333333?style=for-the-badge&logo=safari&logoColor=white" alt="Website"/>
+  <a href="https://xtremagic.com" title="Website">
+    <img src="https://cdn.simpleicons.org/safari/0088FF" alt="Website" width="30" height="30"/>
   </a>
-  <a href="https://www.instagram.com/xtremagic/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/xtremagic/" title="Instagram">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="30" height="30"/>
   </a>
-  <a href="https://x.com/xtremagic">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/xtremagic" title="X">
+    <img src="https://cdn.simpleicons.org/x/808080" alt="X" width="30" height="30"/>
   </a>
-  <a href="https://www.tiktok.com/@vincentlaunay.dev">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@vincentlaunay.dev" title="TikTok">
+    <img src="https://cdn.simpleicons.org/tiktok/808080" alt="TikTok" width="30" height="30"/>
   </a>
-  <a href="https://www.linkedin.com/company/111069506/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/111069506/" title="LinkedIn">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="30" height="30"/>
   </a>
 </p>
 
